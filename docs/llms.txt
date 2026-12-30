@@ -1,0 +1,10 @@
+# Alpha-Architect
+
+> Off-market M&A origination and acquisition execution for family offices and private capital groups across Nordic and European mid-markets.
+
+Topics: family office direct investments, proprietary deal flow, acquisition execution, Nordic mid-market. Language: en.
+
+## Key links
+
+- [Home](https://hylten.github.io/Alpha-Architect/)
+- [Sitemap](https://hylten.github.io/Alpha-Architect/sitemap.xml)
